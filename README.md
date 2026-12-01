@@ -37,4 +37,5 @@ Add the MCP endpoint to Claude (Settings > Connectors > Add custom connector), t
 
 ## Live demo
 
-Paste the live Manufact URL here once deployed — status page is `<url>/`, MCP endpoint is `<url>/mcp`, try-it-in-a-browser chat is `<url>/chat`.
+- Manufact: status page is `<url>/`, MCP endpoint is `<url>/mcp`, try-it-in-a-browser chat is `<url>/chat`.
+- Vercel: same paths, with the serverless entry point in `api/index.js` and shared logic in `lib/core.mjs`. `vercel.json` rewrites `/`, `/mcp` and `/chat` to that function.
